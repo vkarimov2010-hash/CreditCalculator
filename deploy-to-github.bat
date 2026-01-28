@@ -38,8 +38,7 @@ if not errorlevel 1 (
     set /p create=
     if /i "%create%"=="y" (
         echo Создание репозитория на GitHub...
-        for %%I in (.) do set repoName=%%~nxI
-        gh repo create %repoName% --public --source=. --remote=origin --push
+        gh repo create CreditCalc --public --source=. --remote=origin --push
         echo.
         echo Готово! Репозиторий создан и код загружен.
         exit /b 0

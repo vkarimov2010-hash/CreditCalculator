@@ -24,3 +24,8 @@ venv/
 # Local env/config
 .env
 .env.local
+
+# Archives
+*.zip
+*.tar.gz
+*.rar
